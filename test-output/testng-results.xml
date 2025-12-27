@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-26T22:55:12 GMT-08:00" name="Default suite" finished-at="2025-12-26T22:55:37 GMT-08:00" duration-ms="24342">
+    <groups>
+    </groups>
+    <test started-at="2025-12-26T22:55:12 GMT-08:00" name="Default test" finished-at="2025-12-26T22:55:37 GMT-08:00" duration-ms="24342">
+      <class name="com.radioButton.RadioButtonHandling">
+        <test-method signature="RadioButton()[pri:0, instance:com.radioButton.RadioButtonHandling@6771beb3]" started-at="2025-12-26T22:55:12 GMT-08:00" name="RadioButton" finished-at="2025-12-26T22:55:37 GMT-08:00" duration-ms="24296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RadioButton -->
+      </class> <!-- com.radioButton.RadioButtonHandling -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
